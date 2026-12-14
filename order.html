@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Заявка на доставку фруктов Фрукты&Ко." />
+    <title>Заявка — Фрукты&Ко</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Фрукты&Ко</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button><nav class="site-nav" id="site-nav" aria-label="Основная навигация"><a class="nav-link" href="index.html">Главная</a><a class="nav-link" href="catalog.html">Каталог</a><a class="nav-link" href="contacts.html">Контакты</a><a class="nav-link cart-link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a></nav></div></header>
+    <main class="container section-space"><div class="order-layout"><section><div class="page-heading"><p class="eyebrow">Последний шаг</p><h1>Оформить заявку</h1><p>Заполните контакты. После проверки браузер подготовит данные заказа в формате JSON.</p></div><form class="order-form" id="order-form" novalidate>
+      <div class="field-group"><label for="customer-name">Имя</label><input id="customer-name" name="name" autocomplete="name" required minlength="2" aria-describedby="name-error" /><small class="field-error" id="name-error"></small></div>
+      <div class="field-group"><label for="customer-email">E-mail</label><input id="customer-email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" /><small class="field-error" id="email-error"></small></div>
+      <div class="field-group"><label for="customer-phone">Телефон</label><input id="customer-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (900) 000-00-00" required aria-describedby="phone-error" /><small class="field-error" id="phone-error"></small></div>
+      <div class="field-group"><label for="customer-comment">Комментарий к доставке</label><textarea id="customer-comment" name="comment" rows="4" placeholder="Удобное время, пожелания к заказу"></textarea></div>
+      <label class="checkbox-row"><input id="personal-data" name="agreement" type="checkbox" required /><span>Согласен на обработку данных для выполнения учебной заявки</span></label><small class="field-error" id="agreement-error"></small>
+      <button class="button button-primary" type="submit">Подготовить заявку</button>
+      <div class="notice notice-error" id="form-error-summary" role="alert" hidden></div><div class="notice notice-success" id="form-success" role="status" hidden></div>
+      <details class="json-preview" id="json-preview" hidden><summary>Посмотреть подготовленный JSON</summary><pre><code id="json-output"></code></pre></details>
+    </form></section><aside class="order-summary" id="order-summary"></aside></div></main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Фрукты&amp;Ко · Учебный проект</span>
+        <span>Фронтенд и бэкенд разработка · ЭФБО-04-25</span>
+      </div>
+    </footer>
+  </body>
+</html>

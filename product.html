@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Информация о товаре Фрукты&Ко." />
+    <title>Товар — Фрукты&Ко</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header"><div class="container header-inner"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Фрукты&Ко</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button><nav class="site-nav" id="site-nav" aria-label="Основная навигация"><a class="nav-link" href="index.html">Главная</a><a class="nav-link" href="catalog.html">Каталог</a><a class="nav-link" href="contacts.html">Контакты</a><a class="nav-link cart-link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a></nav></div></header>
+    <main class="container section-space">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="index.html">Главная</a><span aria-hidden="true">/</span><a href="catalog.html">Каталог</a><span aria-hidden="true">/</span><span id="breadcrumb-product">Товар</span></nav>
+      <p class="notice notice-info" id="product-status" role="status">Загружаем товар…</p>
+      <section class="product-detail" id="product-detail" hidden></section>
+      <section class="empty-state" id="product-not-found" hidden><h1>Товар не найден</h1><p>Вернитесь в каталог и выберите товар из списка.</p><a class="button button-primary" href="catalog.html">В каталог</a></section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Фрукты&amp;Ко · Учебный проект</span>
+        <span>Фронтенд и бэкенд разработка · ЭФБО-04-25</span>
+      </div>
+    </footer>
+  </body>
+</html>

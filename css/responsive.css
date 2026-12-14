@@ -1,0 +1,46 @@
+/* Плавные диапазоны между контрольными точками: сетки используют minmax(0, 1fr). */
+@media (max-width: 1050px) {
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .catalog-tools { grid-template-columns: minmax(220px, 1.6fr) repeat(2, minmax(150px, 1fr)); }
+}
+
+@media (max-width: 780px) {
+  .container { width: min(100% - 2rem, 680px); }
+  .hero-inner { min-height: auto; grid-template-columns: minmax(0, 1fr) minmax(210px, 0.75fr); gap: 1.5rem; padding-block: 3rem; }
+  .hero-illustration { min-height: 260px; }
+  .catalog-tools { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .search-field { grid-column: 1 / -1; }
+  .product-detail { gap: 1.25rem; }
+  .product-detail-image { min-height: 260px; }
+  .cart-layout, .order-layout { grid-template-columns: minmax(0, 1fr); }
+  .cart-summary, .order-summary { position: static; }
+}
+
+@media (max-width: 620px) {
+  .header-inner { min-height: 64px; flex-wrap: wrap; padding-block: 0.6rem; }
+  .menu-toggle { display: inline-flex; align-items: center; }
+  .site-nav { display: none; width: 100%; flex-direction: column; align-items: stretch; padding: 0.2rem 0 0.5rem; }
+  .site-nav.is-open { display: flex; }
+  .nav-link { justify-content: flex-start; }
+  .hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .hero-copy { max-width: 580px; }
+  .hero-illustration { width: min(100%, 390px); min-height: 245px; justify-self: center; }
+  .feature-grid, .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .callout-row { align-items: flex-start; flex-direction: column; }
+  .product-detail { grid-template-columns: minmax(0, 1fr); }
+  .product-detail-image { min-height: 230px; }
+}
+
+@media (max-width: 460px) {
+  .container { width: min(100% - 1.25rem, 420px); }
+  .product-grid, .feature-grid, .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .catalog-tools { grid-template-columns: minmax(0, 1fr); }
+  .search-field { grid-column: auto; }
+  .product-image-link { min-height: 175px; }
+  .product-image { height: 130px; }
+  .cart-row { align-items: flex-start; flex-direction: column; }
+  .cart-row-actions { width: 100%; justify-content: space-between; }
+  .footer-inner { align-items: flex-start; flex-direction: column; }
+  .pagination { gap: 0.5rem; }
+  .pagination .button { padding-inline: 0.65rem; }
+}

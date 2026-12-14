@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Фрукты&Ко — свежие фрукты с доставкой." />
+    <title>Фрукты&Ко — свежие фрукты с доставкой</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span>Фрукты&Ко</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+        <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+          <a class="nav-link is-current" href="index.html">Главная</a>
+          <a class="nav-link" href="catalog.html">Каталог</a>
+          <a class="nav-link" href="contacts.html">Контакты</a>
+          <a class="nav-link cart-link" href="cart.html">Корзина <span class="cart-count" data-cart-count>0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Сезонный выбор · поставки от фермеров</p>
+            <h1>Свежие фрукты — от сада до вашей двери</h1>
+            <p class="hero-text">Отбираем спелые фрукты небольшими партиями и доставляем в день заказа.</p>
+            <a class="button button-primary" href="catalog.html">Перейти в каталог</a>
+          </div>
+          <div class="hero-illustration" aria-hidden="true">
+            <img src="images/fruits/apple.jpeg" alt="" />
+            <img src="images/fruits/orange.jpeg" alt="" />
+            <img src="images/fruits/grapes.jpeg" alt="" />
+            <img src="images/fruits/strawberry.jpeg" alt="" />
+          </div>
+        </div>
+      </section>
+
+      <section class="container section-space">
+        <div class="section-heading">
+          <p class="eyebrow">Фрукты&Ко</p>
+          <h2>Почему нас выбирают</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-number">01</span><h3>Свежесть</h3><p>Привозим фрукты в течение суток после сбора.</p></article>
+          <article class="feature-card"><span class="feature-number">02</span><h3>Фермеры</h3><p>Работаем напрямую с хозяйствами, без перекупщиков.</p></article>
+          <article class="feature-card"><span class="feature-number">03</span><h3>Доставка</h3><p>Доставляем в день заказа при оформлении до 14:00.</p></article>
+        </div>
+      </section>
+
+      <section class="container section-space">
+        <div class="callout-row"><div><p class="eyebrow">Удобный выбор</p><h2>Каталог с поиском и фильтрами</h2><p>Найди нужный фрукт, отфильтруй товары и собери корзину.</p></div><a class="button button-secondary" href="catalog.html">Открыть каталог</a></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© 2026 Фрукты&amp;Ко · Учебный проект</span>
+        <span>Фронтенд и бэкенд разработка · ЭФБО-04-25</span>
+      </div>
+    </footer>
+  </body>
+</html>
